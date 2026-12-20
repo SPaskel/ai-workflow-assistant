@@ -1,0 +1,44 @@
+{
+  "application_number": "DEMO-001",
+  "application_date": "2026-12-20",
+  "customer": "Тестовая компания Альфа",
+  "carrier": "Тестовая компания Бета",
+  "loading": {
+    "city": "Москва",
+    "location": "условный склад А",
+    "date": "2026-12-22",
+    "time_from": "09:00",
+    "time_to": "12:00"
+  },
+  "unloading": {
+    "city": "Казань",
+    "location": "условный склад Б",
+    "date": "2026-12-23",
+    "time_from": "10:00",
+    "time_to": "14:00"
+  },
+  "cargo": {
+    "description": "Упакованная мебель",
+    "weight_kg": 8000,
+    "volume_m3": 32,
+    "packages": 16,
+    "package_type": "паллеты"
+  },
+  "vehicle": {
+    "type": "тентованный автомобиль",
+    "minimum_payload_kg": 10000,
+    "loading_method": "боковая",
+    "unloading_method": "задняя"
+  },
+  "price": {
+    "amount": 65000,
+    "currency": "RUB",
+    "vat": "без НДС",
+    "payment_working_days": 5,
+    "payment_trigger": "получение закрывающих документов"
+  },
+  "driver": null,
+  "vehicle_registration": null,
+  "signed": false,
+  "synthetic": true
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-workflow-assistant"
+version = "0.1.0"
+description = "Offline proof of concept for request and document workflow automation with read-only MCP."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp==1.29.0", "reportlab>=4.4.10,<6"]
+
+[project.scripts]
+workflow-demo = "ai_workflow_assistant.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ai_workflow_assistant = ["*.txt", "fixtures/*.json", "fonts/*.ttf", "fonts/LICENSE.txt"]
